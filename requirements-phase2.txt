@@ -1,0 +1,4 @@
+# Consolidated into AMC_Project/requirements.txt (kept for Phase 2 reference).
+# Install the complete project environment into .venv with:
+#   .\.venv\Scripts\python.exe -m pip install -r requirements.txt
+-r requirements.txt

@@ -1,0 +1,203 @@
+{
+  "project": "AMC Phase 2 \u2014 Synthetic Digital Modulation I/Q Dataset",
+  "created_utc": "2026-12-22T09:06:16.266762+00:00",
+  "classes": [
+    "BPSK",
+    "QPSK",
+    "8PSK",
+    "16-QAM",
+    "64-QAM"
+  ],
+  "class_to_index": {
+    "BPSK": 0,
+    "QPSK": 1,
+    "8PSK": 2,
+    "16-QAM": 3,
+    "64-QAM": 4
+  },
+  "sample_shape": [
+    2,
+    1024
+  ],
+  "channels": [
+    "I (real)",
+    "Q (imag)"
+  ],
+  "dtype": "float32",
+  "snr_db_grid": [
+    -10.0,
+    -8.0,
+    -6.0,
+    -4.0,
+    -2.0,
+    0.0,
+    2.0,
+    4.0,
+    6.0,
+    8.0,
+    10.0,
+    12.0,
+    14.0,
+    16.0,
+    18.0,
+    20.0
+  ],
+  "dsp": {
+    "samples_per_symbol": 8,
+    "rrc_rolloff_beta": 0.35,
+    "rrc_span_symbols": 8,
+    "rrc_num_taps": 65,
+    "carrier_phase_range": "Uniform[0, 2*pi)",
+    "cfo_cycles_per_sample": [
+      -0.0003,
+      0.0003
+    ],
+    "noise_model": "Complex circular AWGN",
+    "normalization": "Per-example unit RMS power (no cross-split statistics)"
+  },
+  "leakage_prevention": {
+    "base_seed": 2026,
+    "method": "np.random.SeedSequence.spawn(3) \u2014 fully independent generation per split",
+    "overlapping_windows": false
+  },
+  "total_samples": 60000,
+  "total_size_mb": 469.43,
+  "total_generation_seconds": 17.93,
+  "splits": {
+    "train": {
+      "samples": 48000,
+      "shape": [
+        48000,
+        2,
+        1024
+      ],
+      "dtype": "float32",
+      "files": {
+        "X": "X_train.npy",
+        "y": "y_train.npy",
+        "snr": "snr_train.npy"
+      },
+      "size_mb": 375.55,
+      "class_counts": {
+        "BPSK": 9600,
+        "QPSK": 9600,
+        "8PSK": 9600,
+        "16-QAM": 9600,
+        "64-QAM": 9600
+      },
+      "snr_counts": {
+        "-10": 3000,
+        "-8": 3000,
+        "-6": 3000,
+        "-4": 3000,
+        "-2": 3000,
+        "0": 3000,
+        "2": 3000,
+        "4": 3000,
+        "6": 3000,
+        "8": 3000,
+        "10": 3000,
+        "12": 3000,
+        "14": 3000,
+        "16": 3000,
+        "18": 3000,
+        "20": 3000
+      },
+      "per_class_per_snr": 600,
+      "rms_check_mean": 1.0,
+      "rms_check_std": 0.0,
+      "generation_seconds": 14.69,
+      "finite_verified": true
+    },
+    "val": {
+      "samples": 6000,
+      "shape": [
+        6000,
+        2,
+        1024
+      ],
+      "dtype": "float32",
+      "files": {
+        "X": "X_val.npy",
+        "y": "y_val.npy",
+        "snr": "snr_val.npy"
+      },
+      "size_mb": 46.94,
+      "class_counts": {
+        "BPSK": 1200,
+        "QPSK": 1200,
+        "8PSK": 1200,
+        "16-QAM": 1200,
+        "64-QAM": 1200
+      },
+      "snr_counts": {
+        "-10": 375,
+        "-8": 375,
+        "-6": 375,
+        "-4": 375,
+        "-2": 375,
+        "0": 375,
+        "2": 375,
+        "4": 375,
+        "6": 375,
+        "8": 375,
+        "10": 375,
+        "12": 375,
+        "14": 375,
+        "16": 375,
+        "18": 375,
+        "20": 375
+      },
+      "per_class_per_snr": 75,
+      "rms_check_mean": 1.0,
+      "rms_check_std": 0.0,
+      "generation_seconds": 1.67,
+      "finite_verified": true
+    },
+    "test": {
+      "samples": 6000,
+      "shape": [
+        6000,
+        2,
+        1024
+      ],
+      "dtype": "float32",
+      "files": {
+        "X": "X_test.npy",
+        "y": "y_test.npy",
+        "snr": "snr_test.npy"
+      },
+      "size_mb": 46.94,
+      "class_counts": {
+        "BPSK": 1200,
+        "QPSK": 1200,
+        "8PSK": 1200,
+        "16-QAM": 1200,
+        "64-QAM": 1200
+      },
+      "snr_counts": {
+        "-10": 375,
+        "-8": 375,
+        "-6": 375,
+        "-4": 375,
+        "-2": 375,
+        "0": 375,
+        "2": 375,
+        "4": 375,
+        "6": 375,
+        "8": 375,
+        "10": 375,
+        "12": 375,
+        "14": 375,
+        "16": 375,
+        "18": 375,
+        "20": 375
+      },
+      "per_class_per_snr": 75,
+      "rms_check_mean": 1.0,
+      "rms_check_std": 0.0,
+      "generation_seconds": 1.47,
+      "finite_verified": true
+    }
+  }
+}

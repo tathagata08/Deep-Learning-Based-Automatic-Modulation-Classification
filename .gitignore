@@ -1,0 +1,40 @@
+# Python virtual environment & caches
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+
+# Generated synthetic I/Q NumPy arrays (~469 MB; X_train.npy is 375 MB > GitHub 100 MB limit)
+# Regenerate identically in ~18s with: python dataset/generate_dataset.py
+# Note: dataset/data/metadata.json and models/checkpoints/best_amc_cnn.pt ARE tracked.
+dataset/data/*.npy
+
+# Arduino / ESP32 build artifacts
+**/build/
+*.bin
+*.elf
+*.map
+*.hex
+*.d
+*.o
+
+# IDE, OS, and Office temporary files
+.vscode/
+.idea/
+*.swp
+*.swo
+~$*
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Secrets & local environment variables
+.env
+.env.*
+*.key
+*.pem

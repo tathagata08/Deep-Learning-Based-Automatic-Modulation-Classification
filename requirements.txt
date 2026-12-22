@@ -1,0 +1,22 @@
+# AMC Project — Consolidated Python Dependencies (Phases 1–4)
+#
+# Recommended installation into the project virtual environment (.venv):
+#   cd "E:\New folder\DL COMM\AMC_Project"
+#   .\.venv\Scripts\python.exe -m pip install -r requirements.txt
+#
+# PyTorch CPU vs CUDA note:
+#   - CPU-only (default for this Ryzen 7 / Radeon laptop, avoids large CUDA downloads):
+#       .\.venv\Scripts\python.exe -m pip install torch --index-url https://download.pytorch.org/whl/cpu
+#   - CUDA GPU (only if running on an NVIDIA GPU machine):
+#       .\.venv\Scripts\python.exe -m pip install torch --index-url https://download.pytorch.org/whl/cu124
+#
+# Note: scipy and pandas are installed automatically as transitive dependencies
+# of scikit-learn and streamlit; Phase 1 standalone serial verification only
+# needs pyserial (see python/requirements.txt).
+
+numpy>=2.0
+torch>=2.5
+matplotlib>=3.9
+scikit-learn>=1.5
+pyserial>=3.5
+streamlit>=1.40

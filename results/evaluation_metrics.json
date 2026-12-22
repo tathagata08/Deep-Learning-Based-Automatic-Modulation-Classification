@@ -1,0 +1,264 @@
+{
+  "evaluated_utc": "2026-12-22T11:36:49.667282+00:00",
+  "checkpoint": "E:\\New folder\\DL COMM\\AMC_Project\\models\\checkpoints\\best_amc_cnn.pt",
+  "best_epoch": 25,
+  "checkpoint_train_acc": 0.833646,
+  "checkpoint_val_acc": 0.821,
+  "checkpoint_generalization_gap": 0.012646,
+  "test_samples": 6000,
+  "overall_accuracy": 0.815167,
+  "high_snr_accuracy_ge_10db": 0.991111,
+  "macro_precision": 0.814629,
+  "macro_recall": 0.815167,
+  "macro_f1": 0.81439,
+  "weighted_precision": 0.814629,
+  "weighted_recall": 0.815167,
+  "weighted_f1": 0.81439,
+  "per_class": {
+    "BPSK": {
+      "accuracy": 0.994167,
+      "precision": 0.994167,
+      "recall": 0.994167,
+      "f1": 0.994167,
+      "support": 1200
+    },
+    "QPSK": {
+      "accuracy": 0.86,
+      "precision": 0.808777,
+      "recall": 0.86,
+      "f1": 0.833603,
+      "support": 1200
+    },
+    "8PSK": {
+      "accuracy": 0.815833,
+      "precision": 0.819933,
+      "recall": 0.815833,
+      "f1": 0.817878,
+      "support": 1200
+    },
+    "16-QAM": {
+      "accuracy": 0.675833,
+      "precision": 0.742674,
+      "recall": 0.675833,
+      "f1": 0.707679,
+      "support": 1200
+    },
+    "64-QAM": {
+      "accuracy": 0.73,
+      "precision": 0.707593,
+      "recall": 0.73,
+      "f1": 0.718622,
+      "support": 1200
+    }
+  },
+  "confusion_matrix_counts": [
+    [
+      1193,
+      2,
+      2,
+      1,
+      2
+    ],
+    [
+      0,
+      1032,
+      99,
+      25,
+      44
+    ],
+    [
+      2,
+      137,
+      979,
+      40,
+      42
+    ],
+    [
+      2,
+      52,
+      61,
+      811,
+      274
+    ],
+    [
+      3,
+      53,
+      53,
+      215,
+      876
+    ]
+  ],
+  "top_confusion_pairs": [
+    {
+      "true": "16-QAM",
+      "predicted": "64-QAM",
+      "count": 274,
+      "row_pct": 22.83
+    },
+    {
+      "true": "64-QAM",
+      "predicted": "16-QAM",
+      "count": 215,
+      "row_pct": 17.92
+    },
+    {
+      "true": "8PSK",
+      "predicted": "QPSK",
+      "count": 137,
+      "row_pct": 11.42
+    },
+    {
+      "true": "QPSK",
+      "predicted": "8PSK",
+      "count": 99,
+      "row_pct": 8.25
+    },
+    {
+      "true": "16-QAM",
+      "predicted": "8PSK",
+      "count": 61,
+      "row_pct": 5.08
+    },
+    {
+      "true": "64-QAM",
+      "predicted": "QPSK",
+      "count": 53,
+      "row_pct": 4.42
+    }
+  ],
+  "snr_accuracy": {
+    "-10": {
+      "overall": 0.402667,
+      "BPSK": 0.906667,
+      "QPSK": 0.306667,
+      "8PSK": 0.373333,
+      "16-QAM": 0.093333,
+      "64-QAM": 0.333333
+    },
+    "-8": {
+      "overall": 0.450667,
+      "BPSK": 1.0,
+      "QPSK": 0.506667,
+      "8PSK": 0.213333,
+      "16-QAM": 0.16,
+      "64-QAM": 0.373333
+    },
+    "-6": {
+      "overall": 0.525333,
+      "BPSK": 1.0,
+      "QPSK": 0.52,
+      "8PSK": 0.386667,
+      "16-QAM": 0.24,
+      "64-QAM": 0.48
+    },
+    "-4": {
+      "overall": 0.616,
+      "BPSK": 1.0,
+      "QPSK": 0.666667,
+      "8PSK": 0.466667,
+      "16-QAM": 0.373333,
+      "64-QAM": 0.573333
+    },
+    "-2": {
+      "overall": 0.730667,
+      "BPSK": 1.0,
+      "QPSK": 0.826667,
+      "8PSK": 0.746667,
+      "16-QAM": 0.413333,
+      "64-QAM": 0.666667
+    },
+    "0": {
+      "overall": 0.792,
+      "BPSK": 1.0,
+      "QPSK": 0.946667,
+      "8PSK": 0.893333,
+      "16-QAM": 0.573333,
+      "64-QAM": 0.546667
+    },
+    "2": {
+      "overall": 0.826667,
+      "BPSK": 1.0,
+      "QPSK": 0.986667,
+      "8PSK": 0.973333,
+      "16-QAM": 0.68,
+      "64-QAM": 0.493333
+    },
+    "4": {
+      "overall": 0.885333,
+      "BPSK": 1.0,
+      "QPSK": 1.0,
+      "8PSK": 1.0,
+      "16-QAM": 0.706667,
+      "64-QAM": 0.72
+    },
+    "6": {
+      "overall": 0.912,
+      "BPSK": 1.0,
+      "QPSK": 1.0,
+      "8PSK": 1.0,
+      "16-QAM": 0.76,
+      "64-QAM": 0.8
+    },
+    "8": {
+      "overall": 0.954667,
+      "BPSK": 1.0,
+      "QPSK": 1.0,
+      "8PSK": 1.0,
+      "16-QAM": 0.893333,
+      "64-QAM": 0.88
+    },
+    "10": {
+      "overall": 0.973333,
+      "BPSK": 1.0,
+      "QPSK": 1.0,
+      "8PSK": 1.0,
+      "16-QAM": 0.96,
+      "64-QAM": 0.906667
+    },
+    "12": {
+      "overall": 0.997333,
+      "BPSK": 1.0,
+      "QPSK": 1.0,
+      "8PSK": 1.0,
+      "16-QAM": 1.0,
+      "64-QAM": 0.986667
+    },
+    "14": {
+      "overall": 0.981333,
+      "BPSK": 1.0,
+      "QPSK": 1.0,
+      "8PSK": 1.0,
+      "16-QAM": 0.96,
+      "64-QAM": 0.946667
+    },
+    "16": {
+      "overall": 0.994667,
+      "BPSK": 1.0,
+      "QPSK": 1.0,
+      "8PSK": 1.0,
+      "16-QAM": 1.0,
+      "64-QAM": 0.973333
+    },
+    "18": {
+      "overall": 1.0,
+      "BPSK": 1.0,
+      "QPSK": 1.0,
+      "8PSK": 1.0,
+      "16-QAM": 1.0,
+      "64-QAM": 1.0
+    },
+    "20": {
+      "overall": 1.0,
+      "BPSK": 1.0,
+      "QPSK": 1.0,
+      "8PSK": 1.0,
+      "16-QAM": 1.0,
+      "64-QAM": 1.0
+    }
+  },
+  "plots": {
+    "confusion_matrix": "confusion_matrix.png",
+    "snr_accuracy": "snr_accuracy.png",
+    "training_curves": "training_curves.png"
+  }
+}

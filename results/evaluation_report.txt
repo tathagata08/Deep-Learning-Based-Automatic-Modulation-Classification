@@ -1,0 +1,49 @@
+============================================================
+  AMC PHASE 2 — TEST-SET EVALUATION REPORT
+============================================================
+  Checkpoint             : best_amc_cnn.pt (epoch 25)
+  Test Samples           : 6,000
+  Overall Test Accuracy  : 81.52%
+  High-SNR Acc (>=10 dB) : 99.11%
+  Macro Precision / Recall / F1 : 0.8146 / 0.8152 / 0.8144
+  Checkpoint Train / Val Acc    : 83.36% / 82.10% (gap=+1.26%)
+------------------------------------------------------------
+Classification Report:
+              precision    recall  f1-score   support
+
+        BPSK     0.9942    0.9942    0.9942      1200
+        QPSK     0.8088    0.8600    0.8336      1200
+        8PSK     0.8199    0.8158    0.8179      1200
+      16-QAM     0.7427    0.6758    0.7077      1200
+      64-QAM     0.7076    0.7300    0.7186      1200
+
+    accuracy                         0.8152      6000
+   macro avg     0.8146    0.8152    0.8144      6000
+weighted avg     0.8146    0.8152    0.8144      6000
+------------------------------------------------------------
+Confusion Matrix (rows=true, cols=pred):
+             BPSK     QPSK     8PSK   16-QAM   64-QAM
+  BPSK       1193        2        2        1        2
+  QPSK          0     1032       99       25       44
+  8PSK          2      137      979       40       42
+  16-QAM        2       52       61      811      274
+  64-QAM        3       53       53      215      876
+------------------------------------------------------------
+Accuracy by SNR (dB):
+   -10 dB | Overall:  40.3% | BPSK: 90.7%  QPSK: 30.7%  8PSK: 37.3%  16-QAM:  9.3%  64-QAM: 33.3%
+    -8 dB | Overall:  45.1% | BPSK:100.0%  QPSK: 50.7%  8PSK: 21.3%  16-QAM: 16.0%  64-QAM: 37.3%
+    -6 dB | Overall:  52.5% | BPSK:100.0%  QPSK: 52.0%  8PSK: 38.7%  16-QAM: 24.0%  64-QAM: 48.0%
+    -4 dB | Overall:  61.6% | BPSK:100.0%  QPSK: 66.7%  8PSK: 46.7%  16-QAM: 37.3%  64-QAM: 57.3%
+    -2 dB | Overall:  73.1% | BPSK:100.0%  QPSK: 82.7%  8PSK: 74.7%  16-QAM: 41.3%  64-QAM: 66.7%
+    +0 dB | Overall:  79.2% | BPSK:100.0%  QPSK: 94.7%  8PSK: 89.3%  16-QAM: 57.3%  64-QAM: 54.7%
+    +2 dB | Overall:  82.7% | BPSK:100.0%  QPSK: 98.7%  8PSK: 97.3%  16-QAM: 68.0%  64-QAM: 49.3%
+    +4 dB | Overall:  88.5% | BPSK:100.0%  QPSK:100.0%  8PSK:100.0%  16-QAM: 70.7%  64-QAM: 72.0%
+    +6 dB | Overall:  91.2% | BPSK:100.0%  QPSK:100.0%  8PSK:100.0%  16-QAM: 76.0%  64-QAM: 80.0%
+    +8 dB | Overall:  95.5% | BPSK:100.0%  QPSK:100.0%  8PSK:100.0%  16-QAM: 89.3%  64-QAM: 88.0%
+   +10 dB | Overall:  97.3% | BPSK:100.0%  QPSK:100.0%  8PSK:100.0%  16-QAM: 96.0%  64-QAM: 90.7%
+   +12 dB | Overall:  99.7% | BPSK:100.0%  QPSK:100.0%  8PSK:100.0%  16-QAM:100.0%  64-QAM: 98.7%
+   +14 dB | Overall:  98.1% | BPSK:100.0%  QPSK:100.0%  8PSK:100.0%  16-QAM: 96.0%  64-QAM: 94.7%
+   +16 dB | Overall:  99.5% | BPSK:100.0%  QPSK:100.0%  8PSK:100.0%  16-QAM:100.0%  64-QAM: 97.3%
+   +18 dB | Overall: 100.0% | BPSK:100.0%  QPSK:100.0%  8PSK:100.0%  16-QAM:100.0%  64-QAM:100.0%
+   +20 dB | Overall: 100.0% | BPSK:100.0%  QPSK:100.0%  8PSK:100.0%  16-QAM:100.0%  64-QAM:100.0%
+============================================================
